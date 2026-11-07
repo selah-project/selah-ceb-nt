@@ -1,0 +1,263 @@
+{:lang :ceb,
+ :book :1-corinthians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὅλως" "Sa tanan"]
+   ["ἀκούεται" "gadungog"]
+   ["ἐν" "sa"]
+   ["ὑμῖν" "kaninyo"]
+   ["πορνεία," "pagpanapak"]
+   ["καὶ" "ug"]
+   ["τοιαύτη" "ingon niana"]
+   ["πορνεία" "pagpanapak"]
+   ["ἥτις" "nga"]
+   ["οὐδὲ" "bisan sa"]
+   ["ἐν" "sa"]
+   ["τοῖς" "mga"]
+   ["ἔθνεσιν," "gentil"]
+   ["ὥστε" "aron nga"]
+   ["γυναῖκά" "asawa"]
+   ["τινα" "usa ka"]
+   ["τοῦ" "sa"]
+   ["πατρὸς" "amahan"]
+   ["ἔχειν." "mokuha"]],
+  2
+  [["καὶ" "Ug"]
+   ["ὑμεῖς" "kamo"]
+   ["πεφυσιωμένοι" "gitambogan"]
+   ["ἐστέ," "kamo"]
+   ["καὶ" "ug"]
+   ["οὐχὶ" "wala"]
+   ["μᾶλλον" "hinuon"]
+   ["ἐπενθήσατε," "naghinuksol"]
+   ["ἵνα" "aron nga"]
+   ["ἀρθῇ" "kuhaon"]
+   ["ἐκ" "gikan sa"]
+   ["μέσου" "tunga"]
+   ["ὑμῶν" "ninyo"]
+   ["ὁ" "ang"]
+   ["τὸ" "ang"]
+   ["ἔργον" "buhat"]
+   ["τοῦτο" "kini"]
+   ["πράξας;" "nagbuhat"]],
+  3
+  [["ἐγὼ" "Ako"]
+   ["μὲν" "bisan"]
+   ["γάρ," "kay"]
+   ["ἀπὼν" "walay didto"]
+   ["τῷ" "sa"]
+   ["σώματι" "lawas"]
+   ["παρὼν" "anaa didto"]
+   ["δὲ" "apan"]
+   ["τῷ" "sa"]
+   ["πνεύματι," "espiritu"]
+   ["ἤδη" "karon na"]
+   ["κέκρικα" "naghukom na ako"]
+   ["ὡς" "ingon nga"]
+   ["παρὼν" "anaa didto"]
+   ["τὸν" "ang"]
+   ["οὕτως" "ingon niana"]
+   ["τοῦτο" "kini"]
+   ["κατεργασάμενον" "nagbuhat"]],
+  4
+  [["ἐν" "Sa"]
+   ["τῷ" "sa"]
+   ["ὀνόματι" "ngalan"]
+   ["τοῦ" "sa"]
+   ["κυρίου" "Ginoo"]
+   ["Ἰησοῦ," "Jesus"]
+   ["συναχθέντων" "natipon"]
+   ["ὑμῶν" "ninyo"]
+   ["καὶ" "ug"]
+   ["τοῦ" "sa"]
+   ["ἐμοῦ" "ako"]
+   ["πνεύματος" "espiritu"]
+   ["σὺν" "kauban"]
+   ["τῇ" "sa"]
+   ["δυνάμει" "gahum"]
+   ["τοῦ" "sa"]
+   ["κυρίου" "Ginoo"]
+   ["ἡμῶν" "nato"]
+   ["Ἰησοῦ," "Jesus"]],
+  5
+  [["παραδοῦναι" "ihiusa"]
+   ["τὸν" "ang"]
+   ["τοιοῦτον" "ingon niana"]
+   ["τῷ" "sa"]
+   ["σατανᾷ" "Satanas"]
+   ["εἰς" "alang sa"]
+   ["ὄλεθρον" "kalaglagan"]
+   ["τῆς" "sa"]
+   ["σαρκός," "unod"]
+   ["ἵνα" "aron nga"]
+   ["τὸ" "ang"]
+   ["πνεῦμα" "espiritu"]
+   ["σωθῇ" "maluwas"]
+   ["ἐν" "sa"]
+   ["τῇ" "adlaw"]
+   ["ἡμέρᾳ" "sa"]
+   ["τοῦ" "Ginoo"]
+   ["κυρίου" "Ginoo"]
+   ["Ἰησοῦ." "Jesus"]],
+  6
+  [["Οὐ" "Dili"]
+   ["καλὸν" "maayo"]
+   ["τὸ" "ang"]
+   ["καύχημα" "pagpasigarbo"]
+   ["ὑμῶν." "ninyo"]
+   ["οὐκ" "wala"]
+   ["οἴδατε" "nasayod"]
+   ["ὅτι" "nga"]
+   ["μικρὰ" "gamay"]
+   ["ζύμη" "lebadura"]
+   ["ὅλον" "ang tibuok"]
+   ["τὸ" "ang"]
+   ["φύραμα" "tapol"]
+   ["ζυμοῖ;" "nagpaalsa"]],
+  7
+  [["ἐκκαθάρατε" "Panlimpyohi"]
+   ["τὴν" "ang"]
+   ["παλαιὰν" "daan"]
+   ["ζύμην," "lebadura"]
+   ["ἵνα" "aron nga"]
+   ["ἦτε" "kamo"]
+   ["νέον" "bag-o"]
+   ["φύραμα," "tapol"]
+   ["καθώς" "ingon nga"]
+   ["ἐστε" "kamo"]
+   ["ἄζυμοι·" "walay lebadura"]
+   ["καὶ" "ug"]
+   ["γὰρ" "kay"]
+   ["τὸ" "ang"]
+   ["πάσχα" "Paskua"]
+   ["ἡμῶν" "nato"]
+   ["ἐτύθη" "gisacrificio"]
+   ["Χριστός·" "Cristo"]],
+  8
+  [["ὥστε" "Busa"]
+   ["ἑορτάζωμεν," "magfestin kita"]
+   ["μὴ" "ayaw"]
+   ["ἐν" "sa"]
+   ["ζύμῃ" "lebadura"]
+   ["παλαιᾷ" "daan"]
+   ["μηδὲ" "ni sa"]
+   ["ἐν" "sa"]
+   ["ζύμῃ" "lebadura"]
+   ["κακίας" "kadautan"]
+   ["καὶ" "ug"]
+   ["πονηρίας," "kahait"]
+   ["ἀλλ'" "kundi"]
+   ["ἐν" "sa"]
+   ["ἀζύμοις" "walay lebadura"]
+   ["εἰλικρινίας" "kalinawasan"]
+   ["καὶ" "ug"]
+   ["ἀληθείας." "kamatuoran"]],
+  9
+  [["Ἔγραψα" "Nagsulat ako"]
+   ["ὑμῖν" "kaninyo"]
+   ["ἐν" "sa"]
+   ["τῇ" "ang"]
+   ["ἐπιστολῇ" "sulat"]
+   ["μὴ" "ayaw"]
+   ["συναναμίγνυσθαι" "pag-uban"]
+   ["πόρνοις," "mga machor"]],
+  10
+  [["οὐ" "dili"]
+   ["πάντως" "sa tanan"]
+   ["τοῖς" "ang"]
+   ["πόρνοις" "mga machor"]
+   ["τοῦ" "ang"]
+   ["κόσμου" "kalibotan"]
+   ["τούτου" "kini"]
+   ["ἢ" "kun"]
+   ["τοῖς" "ang"]
+   ["πλεονέκταις" "magpahamtang"]
+   ["καὶ" "ug"]
+   ["ἅρπαξιν" "mga manulip"]
+   ["ἢ" "kun"]
+   ["εἰδωλολάτραις," "mga simbahon sa diosdios"]
+   ["ἐπεὶ" "kay"]
+   ["ὠφείλετε" "kinahanglan kamo unta"]
+   ["ἄρα" "busa"]
+   ["ἐκ" "gikan sa"]
+   ["τοῦ" "ang"]
+   ["κόσμου" "kalibotan"]
+   ["ἐξελθεῖν." "mogawas"]],
+  11
+  [["νυνὶ" "karon"]
+   ["δὲ" "apan"]
+   ["ἔγραψα" "nagsulat ako"]
+   ["ὑμῖν" "kaninyo"]
+   ["μὴ" "ayaw"]
+   ["συναναμίγνυσθαι" "pag-uban"]
+   ["ἐάν" "kung"]
+   ["τις" "bisan kinsa"]
+   ["ἀδελφὸς" "igsoon"]
+   ["ὀνομαζόμενος" "nga ginganlan"]
+   ["ᾖ" "mao siya"]
+   ["πόρνος" "machor"]
+   ["ἢ" "kun"]
+   ["πλεονέκτης" "magpahamtang"]
+   ["ἢ" "kun"]
+   ["εἰδωλολάτρης" "simbahon sa diosdios"]
+   ["ἢ" "kun"]
+   ["λοίδορος" "insultador"]
+   ["ἢ" "kun"]
+   ["μέθυσος" "hubog"]
+   ["ἢ" "kun"]
+   ["ἅρπαξ," "manulip"]
+   ["τῷ" "ang"]
+   ["τοιούτῳ" "ingon niana"]
+   ["μηδὲ" "ni"]
+   ["συνεσθίειν." "pagkaon kauban"]],
+  12
+  [["τί" "unsa"]
+   ["γάρ" "kay"]
+   ["μοι" "kanako"]
+   ["τοὺς" "ang"]
+   ["ἔξω" "gawas"]
+   ["κρίνειν;" "paghukom"]
+   ["οὐχὶ" "wala ba"]
+   ["τοὺς" "ang"]
+   ["ἔσω" "sulod"]
+   ["ὑμεῖς" "kamo"]
+   ["κρίνετε;" "naghukom"]],
+  13
+  [["τοὺς" "ang"]
+   ["δὲ" "apan"]
+   ["ἔξω" "gawas"]
+   ["ὁ" "ang"]
+   ["θεὸς" "Diyos"]
+   ["κρινεῖ." "magahukom"]
+   ["ἐξάρατε" "pagtangtanga"]
+   ["τὸν" "ang"]
+   ["πονηρὸν" "daotan"]
+   ["ἐξ" "gikan sa"]
+   ["ὑμῶν" "kaninyo"]
+   ["αὐτῶν." "kanila"]]}}

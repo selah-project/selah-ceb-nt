@@ -1,0 +1,387 @@
+{:lang :ceb,
+ :book :1-corinthians,
+ :chapter 16,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Περὶ" "mahitungod sa"]
+   ["δὲ" "ug"]
+   ["τῆς" "ang"]
+   ["λογίας" "tinigumong donasyon"]
+   ["τῆς" "ang"]
+   ["εἰς" "alang sa"]
+   ["τοὺς" "ang"]
+   ["ἁγίους," "mga balaan"]
+   ["ὥσπερ" "ingon nga"]
+   ["διέταξα" "gitakda nako"]
+   ["ταῖς" "sa"]
+   ["ἐκκλησίαις" "mga simbahan"]
+   ["τῆς" "sa"]
+   ["Γαλατίας," "Galasya"]
+   ["οὕτως" "mao usab kini"]
+   ["καὶ" "ug"]
+   ["ὑμεῖς" "kamo"]
+   ["ποιήσατε." "buhata ninyo"]],
+  2
+  [["κατὰ" "kung matunong ang"]
+   ["μίαν" "usa"]
+   ["σαββάτου" "adlaw sa pagpahuway"]
+   ["ἕκαστος" "ang matag usa"]
+   ["ὑμῶν" "ninyo"]
+   ["παρ'" "gikan sa"]
+   ["ἑαυτῷ" "kaugalingon"]
+   ["τιθέτω" "magbutang siya"]
+   ["θησαυρίζων" "nagatigom"]
+   ["ὅ" "nga"]
+   ["τι" "bisan unsa"]
+   ["ἂν" "gani"]
+   ["εὐοδῶται," "malampuson siya"]
+   ["ἵνα" "aron"]
+   ["μὴ" "nga dili"]
+   ["ὅταν" "kung"]
+   ["ἔλθω" "maganha ako"]
+   ["τότε" "niadtong panahona"]
+   ["λογίαι" "ang mga tinigumong donasyon"]
+   ["γίνωνται." "mahimo"]],
+  3
+  [["ὅταν" "kung"]
+   ["δὲ" "ug"]
+   ["παραγένωμαι," "maganha ako"]
+   ["οὓς" "kanila"]
+   ["ἐὰν" "kung"]
+   ["δοκιμάσητε," "pagasuwayan ninyo"]
+   ["δι'" "pinaagi sa"]
+   ["ἐπιστολῶν" "mga sulat"]
+   ["τούτους" "kining mga tawhana"]
+   ["πέμψω" "padad-on nako"]
+   ["ἀπενεγκεῖν" "aron dad-on"]
+   ["τὴν" "ang"]
+   ["χάριν" "gasa"]
+   ["ὑμῶν" "ninyo"]
+   ["εἰς" "ngadto sa"]
+   ["Ἱερουσαλήμ·" "Jerusalem"]],
+  4
+  [["ἐὰν" "kung"]
+   ["δὲ" "ug"]
+   ["ᾖ" "angay kini"]
+   ["ἄξιον" "angay"]
+   ["τοῦ" "nga"]
+   ["κἀμὲ" "ako usab"]
+   ["πορεύεσθαι," "magpanaw"]
+   ["σὺν" "kauban"]
+   ["ἐμοὶ" "kanako"]
+   ["πορεύσονται." "magapanaw sila"]],
+  5
+  [["ἐλεύσομαι" "manganha ako"]
+   ["δὲ" "ug"]
+   ["πρὸς" "ngadto sa"]
+   ["ὑμᾶς" "kamo"]
+   ["ὅταν" "kung"]
+   ["Μακεδονίαν" "Masedonya"]
+   ["διέλθω·" "magagi ako"]
+   ["Μακεδονίαν" "Masedonya"]
+   ["γὰρ" "kay"]
+   ["διέρχομαι," "nagagi ako"]],
+  6
+  [["πρὸς" "ngadto sa"]
+   ["ὑμᾶς" "kamo"]
+   ["δὲ" "ug"]
+   ["τυχὸν" "tingali"]
+   ["παραμενῶ" "magpabilin ako"]
+   ["ἢ" "o"]
+   ["καὶ" "bisan"]
+   ["παραχειμάσω," "mag-overwinter ako"]
+   ["ἵνα" "aron"]
+   ["ὑμεῖς" "kamo"]
+   ["με" "ako"]
+   ["προπέμψητε" "pauna ninyo"]
+   ["οὗ" "diin"]
+   ["ἐὰν" "kung"]
+   ["πορεύωμαι." "magapanaw ako"]],
+  7
+  [["οὐ" "dili"]
+   ["θέλω" "ganahan ako"]
+   ["γὰρ" "kay"]
+   ["ὑμᾶς" "kamo"]
+   ["ἄρτι" "karon"]
+   ["ἐν" "sa"]
+   ["παρόδῳ" "pag-agig lakang lamang"]
+   ["ἰδεῖν," "makita"]
+   ["ἐλπίζω" "naglaom ako"]
+   ["γὰρ" "kay"]
+   ["χρόνον" "panahon"]
+   ["τινὰ" "usa ka"]
+   ["ἐπιμεῖναι" "magpabilin"]
+   ["πρὸς" "uban sa"]
+   ["ὑμᾶς," "kamo"]
+   ["ἐὰν" "kung"]
+   ["ὁ" "ang"]
+   ["κύριος" "Ginoo"]
+   ["ἐπιτρέψῃ." "magtugot"]],
+  8
+  [["ἐπιμενῶ" "magpabilin ako"]
+   ["δὲ" "ug"]
+   ["ἐν" "sa"]
+   ["Ἐφέσῳ" "Efeso"]
+   ["ἕως" "hangtod sa"]
+   ["τῆς" "ang"]
+   ["πεντηκοστῆς·" "Pentekostes"]],
+  9
+  [["θύρα" "pultahan"]
+   ["γάρ" "kay"]
+   ["μοι" "kanako"]
+   ["ἀνέῳγεν" "nagbukas"]
+   ["μεγάλη" "dako"]
+   ["καὶ" "ug"]
+   ["ἐνεργής," "epektibo"]
+   ["καὶ" "ug"]
+   ["ἀντικείμενοι" "nagbatok"]
+   ["πολλοί." "daghan"]],
+  10
+  [["Ἐὰν" "kung"]
+   ["δὲ" "ug"]
+   ["ἔλθῃ" "maganha"]
+   ["Τιμόθεος," "Timoteo"]
+   ["βλέπετε" "pagbantay kamo"]
+   ["ἵνα" "aron"]
+   ["ἀφόβως" "nga walay kahadlok"]
+   ["γένηται" "mahimo siya"]
+   ["πρὸς" "uban sa"]
+   ["ὑμᾶς," "kamo"]
+   ["τὸ" "ang"]
+   ["γὰρ" "kay"]
+   ["ἔργον" "buhat"]
+   ["κυρίου" "sa Ginoo"]
+   ["ἐργάζεται" "nagatrabaho siya"]
+   ["ὡς" "ingon nga"]
+   ["κἀγώ·" "ako usab"]],
+  11
+  [["μή" "ayaw"]
+   ["τις" "bisan kinsa"]
+   ["οὖν" "busa"]
+   ["αὐτὸν" "siya"]
+   ["ἐξουθενήσῃ." "pagtamay"]
+   ["προπέμψατε" "padad-a sa una"]
+   ["δὲ" "ug"]
+   ["αὐτὸν" "siya"]
+   ["ἐν" "sa"]
+   ["εἰρήνῃ," "kalinaw"]
+   ["ἵνα" "aron"]
+   ["ἔλθῃ" "m0ag-anhi"]
+   ["πρός" "ngadto kang"]
+   ["με," "ako"]
+   ["ἐκδέχομαι" "naghulat"]
+   ["γὰρ" "kay"]
+   ["αὐτὸν" "siya"]
+   ["μετὰ" "kauban"]
+   ["τῶν" "ang"]
+   ["ἀδελφῶν." "mga igsoon"]],
+  12
+  [["Περὶ" "mahitungod kang"]
+   ["δὲ" "ug"]
+   ["Ἀπολλὼ" "Apolos"]
+   ["τοῦ" "ang"]
+   ["ἀδελφοῦ," "igsoon"]
+   ["πολλὰ" "dako"]
+   ["παρεκάλεσα" "giduso ko"]
+   ["αὐτὸν" "siya"]
+   ["ἵνα" "aron"]
+   ["ἔλθῃ" "moadto"]
+   ["πρὸς" "ngadto kaninyo"]
+   ["ὑμᾶς" "kamo"]
+   ["μετὰ" "kauban"]
+   ["τῶν" "ang"]
+   ["ἀδελφῶν·" "mga igsoon"]
+   ["καὶ" "ug"]
+   ["πάντως" "sa tanan nga paagi"]
+   ["οὐκ" "dili"]
+   ["ἦν" "kini ang"]
+   ["θέλημα" "bukod"]
+   ["ἵνα" "aron"]
+   ["νῦν" "karon"]
+   ["ἔλθῃ," "moadto"]
+   ["ἐλεύσεται" "m0ag-anhi"]
+   ["δὲ" "apan"]
+   ["ὅταν" "sa diha nga"]
+   ["εὐκαιρήσῃ." "magkahimolang panahon"]],
+  13
+  [["Γρηγορεῖτε," "Magbantay kamo"]
+   ["στήκετε" "Magbarug kamo"]
+   ["ἐν" "sa"]
+   ["τῇ" "ang"]
+   ["πίστει," "pagtuo"]
+   ["ἀνδρίζεσθε," "Maghimo kamo ug kaisog"]
+   ["κραταιοῦσθε·" "Palig-ona kamo ang inyong kaugalingon"]],
+  14
+  [["πάντα" "tanang butang"]
+   ["ὑμῶν" "ninyo"]
+   ["ἐν" "sa"]
+   ["ἀγάπῃ" "gugma"]
+   ["γινέσθω." "himoa"]],
+  15
+  [["Παρακαλῶ" "Nagpanglimot ako"]
+   ["δὲ" "ug"]
+   ["ὑμᾶς," "kaninyo"]
+   ["ἀδελφοί·" "mga igsoon"]
+   ["οἴδατε" "nasayod kamo"]
+   ["τὴν" "ang"]
+   ["οἰκίαν" "panimalay"]
+   ["Στεφανᾶ," "ni Stephanas"]
+   ["ὅτι" "nga"]
+   ["ἔστιν" "mao kini"]
+   ["ἀπαρχὴ" "unang bunga"]
+   ["τῆς" "ang"]
+   ["Ἀχαϊας" "sa Achaia"]
+   ["καὶ" "ug"]
+   ["εἰς" "ngadto sa"]
+   ["διακονίαν" "pag-alagad"]
+   ["τοῖς" "sa"]
+   ["ἁγίοις" "mga balaan"]
+   ["ἔταξαν" "nagbutang sila"]
+   ["ἑαυτούς·" "sa ilang kaugalingon"]],
+  16
+  [["ἵνα" "aron"]
+   ["καὶ" "usab"]
+   ["ὑμεῖς" "kamo"]
+   ["ὑποτάσσησθε" "magpaubos kamo"]
+   ["τοῖς" "sa"]
+   ["τοιούτοις" "ingon niana nga mga tawo"]
+   ["καὶ" "ug"]
+   ["παντὶ" "kang tanan"]
+   ["τῷ" "ang"]
+   ["συνεργοῦντι" "nagtambayayong"]
+   ["καὶ" "ug"]
+   ["κοπιῶντι." "nagkakabug-at sa pagpaningkamot"]],
+  17
+  [["χαίρω" "Nagkalipay ako"]
+   ["δὲ" "apan"]
+   ["ἐπὶ" "sa"]
+   ["τῇ" "ang"]
+   ["παρουσίᾳ" "pag-abot"]
+   ["Στεφανᾶ" "ni Stephanas"]
+   ["καὶ" "ug"]
+   ["Φορτουνάτου" "ni Fortunatus"]
+   ["καὶ" "ug"]
+   ["Ἀχαϊκοῦ," "ni Achaicus"]
+   ["ὅτι" "kay"]
+   ["τὸ" "ang"]
+   ["ὑμέτερον" "inyong"]
+   ["ὑστέρημα" "kakulang"]
+   ["οὗτοι" "kining mga tawhana"]
+   ["ἀνεπλήρωσαν," "napuno nila"]],
+  18
+  [["ἀνέπαυσαν" "nagpahulay"]
+   ["γὰρ" "kay"]
+   ["τὸ" "ang"]
+   ["ἐμὸν" "ako nga"]
+   ["πνεῦμα" "espiritu"]
+   ["καὶ" "ug"]
+   ["τὸ" "ang"]
+   ["ὑμῶν." "inyo"]
+   ["ἐπιγινώσκετε" "ila ninyong naila"]
+   ["οὖν" "busa"]
+   ["τοὺς" "ang"]
+   ["τοιούτους." "ingon niana nga mga tawo"]],
+  19
+  [["Ἀσπάζονται" "Nagpangumusta"]
+   ["ὑμᾶς" "kaninyo"]
+   ["αἱ" "ang"]
+   ["ἐκκλησίαι" "mga simbahan"]
+   ["τῆς" "ang"]
+   ["Ἀσίας." "sa Asia"]
+   ["ἀσπάζεται" "nagpangumusta"]
+   ["ὑμᾶς" "kaninyo"]
+   ["ἐν" "sa"]
+   ["κυρίῳ" "Ginoo"]
+   ["πολλὰ" "dako"]
+   ["Ἀκύλας" "si Aquila"]
+   ["καὶ" "ug"]
+   ["Πρίσκα" "si Priscila"]
+   ["σὺν" "kauban"]
+   ["τῇ" "ang"]
+   ["κατ'" "sa"]
+   ["οἶκον" "panimalay"]
+   ["αὐτῶν" "nila"]
+   ["ἐκκλησίᾳ." "simbahan"]],
+  20
+  [["ἀσπάζονται" "Nagpangumusta"]
+   ["ὑμᾶς" "kaninyo"]
+   ["οἱ" "ang"]
+   ["ἀδελφοὶ" "mga igsoon"]
+   ["πάντες." "tanang"]
+   ["ἀσπάσασθε" "pangumustahi ninyo"]
+   ["ἀλλήλους" "ang usag usa"]
+   ["ἐν" "sa"]
+   ["φιλήματι" "halok"]
+   ["ἁγίῳ." "balaan"]],
+  21
+  [["Ὁ" "ang"]
+   ["ἀσπασμὸς" "pangumusta"]
+   ["τῇ" "sa"]
+   ["ἐμῇ" "akong"]
+   ["χειρὶ" "kamot"]
+   ["Παύλου." "ni Pablo"]],
+  22
+  [["εἴ" "kon"]
+   ["τις" "bisan kinsa"]
+   ["οὐ" "dili"]
+   ["φιλεῖ" "higugmaon"]
+   ["τὸν" "ang"]
+   ["κύριον," "Ginoo"]
+   ["ἤτω" "magmalinawon"]
+   ["ἀνάθεμα." "gipahinon"]
+   ["μαρὰν" "Maran"]
+   ["ἀθά." "ata"]],
+  23
+  [["ἡ" "ang"]
+   ["χάρις" "grasya"]
+   ["τοῦ" "sa"]
+   ["κυρίου" "Ginoo"]
+   ["Ἰησοῦ" "si Jesus"]
+   ["μεθ'" "uban"]
+   ["ὑμῶν." "kaninyo"]],
+  24
+  [["ἡ" "ang"]
+   ["ἀγάπη" "gugma"]
+   ["μου" "nako"]
+   ["μετὰ" "uban"]
+   ["πάντων" "tanang"]
+   ["ὑμῶν" "kaninyo"]
+   ["ἐν" "diha"]
+   ["Χριστῷ" "kang Kristo"]
+   ["Ἰησοῦ." "si Jesus"]]}}
